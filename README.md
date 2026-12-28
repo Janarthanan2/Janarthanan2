@@ -86,10 +86,10 @@ Hey there! I'm **Janarthanan V K**, an Artificial Intelligence and Data Science 
 
 <div align="center">
   <a href="https://github.com/Janarthanan2">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Janarthanan2&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
+    <img width="49%" src="./profile/stats.svg" alt="GitHub profile statistics" />
   </a>
   <a href="https://github.com/Janarthanan2">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Janarthanan2&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top programming languages" />
+    <img width="49%" src="./profile/top-langs.svg" alt="Top programming languages" />
   </a>
 </div>
 
