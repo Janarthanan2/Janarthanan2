@@ -1,7 +1,7 @@
 <!-- Profile README for github.com/Janarthanan2 -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Janarthanan+V+K+%F0%9F%91%8B;AI+%26+Data+Science+Student;Software+Developer;AI%2FML+%26+Data+Analytics+Enthusiast" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Janarthanan+V+K+%F0%9F%91%8B;Software+Developer;Data+Scientist;Data+Analyst;AI+%26+Data+Science+Enthusiast" alt="Typing introduction" />
   <br/>
   <img src="https://komarev.com/ghpvc/?username=Janarthanan2&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
   <a href="https://github.com/Janarthanan2?tab=followers"><img src="https://img.shields.io/github/followers/Janarthanan2?style=for-the-badge&logo=github&label=Followers&color=181717" alt="GitHub followers" /></a>
@@ -12,10 +12,12 @@
 
 ## 👨‍💻 About Me
 
-Hey there! I'm **Janarthanan V K**, an Artificial Intelligence and Data Science graduate-in-progress who enjoys building useful applications with software engineering, AI and data.
+Hey there! I'm **Janarthanan V K**, a software developer, aspiring data scientist and data analyst with an Artificial Intelligence and Data Science background. I enjoy building applications, developing machine learning solutions and turning data into actionable insights.
 
 - 🎓 **B.Tech – Artificial Intelligence and Data Science** (2022–2026)
-- 💡 Interested in **backend development, full-stack applications, machine learning and data analytics**
+- 💻 **Software Developer** focused on backend and full-stack application development
+- 🤖 **Data Scientist** interested in machine learning, AI and predictive modelling
+- 📊 **Data Analyst** focused on data exploration, visualization and business insights
 - 🔭 Building projects that connect technology with real-world problems
 - 🌱 Continuously learning and improving my development skills
 - ⚡ I enjoy exploring ideas, solving problems and turning concepts into working solutions
