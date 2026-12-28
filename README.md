@@ -82,14 +82,14 @@ Hey there! I'm **Janarthanan V K**, an Artificial Intelligence and Data Science 
 
 ---
 
-## 📈 GitHub Dashboard
+## 📊 GitHub Dashboard
 
 <div align="center">
   <a href="https://github.com/Janarthanan2">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Janarthanan2&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Janarthanan2&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
   </a>
   <a href="https://github.com/Janarthanan2">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Janarthanan2&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Janarthanan2&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top programming languages" />
   </a>
 </div>
 
@@ -97,13 +97,11 @@ Hey there! I'm **Janarthanan V K**, an Artificial Intelligence and Data Science 
   <img width="70%" src="https://streak-stats.demolab.com?user=Janarthanan2&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-<details>
-<summary><strong>📅 Contribution activity</strong></summary>
-<br/>
+### 📅 Contribution Activity
+
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Janarthanan2&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Janarthanan2&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </div>
-</details>
 
 ---
 
